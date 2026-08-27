@@ -1,0 +1,260 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e40af,
+        #2563eb
+    );
+    color: white;
+}
+
+
+/* =========================
+   ANIMAÇÕES
+   ========================= */
+
+@keyframes entrada {
+    from {
+        transform: translateY(-30px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+/* =========================
+   PÁGINA INICIAL
+   ========================= */
+
+.inicio {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #E0F2FE;
+}
+
+.inicio h1 {
+    animation: entrada 0.4s;
+}
+
+.inicio p {
+    animation: entrada 0.8s;
+}
+
+.inicio button {
+    background: linear-gradient(135deg, #38BDF8, #2563EB);
+    color: #FFFFFF;
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: transform 0.1s;
+    animation: entrada 1.2s;
+}
+
+.inicio button:active {
+    transform: scale(0.95);
+}
+
+
+/* =========================
+   CURRÍCULO
+   ========================= */
+
+.cabecalho {
+    padding: 10px;
+    font-size: 25px;
+    text-align: center;
+}
+
+.curriculo {
+    padding: 20px;
+}
+
+
+/* =========================
+   SOBRE
+   ========================= */
+
+.sobre {
+    background: linear-gradient(135deg, #0F172A, #1E40AF);
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 10px #38BDF8;
+    line-height: 22px;
+
+    animation: entrada 1s;
+    animation-delay: 0.2s;
+    animation-fill-mode: backwards;
+}
+
+.sobre h2 {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.sobre:active {
+    border: 2px solid cornflowerblue;
+}
+
+
+/* =========================
+   HABILIDADES
+   ========================= */
+
+.habilidades {
+    background: linear-gradient(135deg, #0F172A, #1E40AF);
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 10px #38BDF8;
+
+    animation: entrada 1s;
+    animation-delay: 0.4s;
+    animation-fill-mode: backwards;
+}
+
+.habilidades h2 {
+    text-align: center;
+}
+
+.habilidades:active {
+    border: 2px solid cornflowerblue;
+}
+
+.habilidades ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.habilidades li {
+    background: linear-gradient(135deg, #0f172a, #1e40af);
+    border-radius: 10px;
+    border: 1px solid darkblue;
+    font-size: 16px;
+    padding: 8px;
+    font-weight: 100;
+}
+
+.habilidades li:active {
+    border: 2px solid cornflowerblue;
+}
+
+
+/* =========================
+   PROJETOS
+   ========================= */
+
+.projetos {
+    background: linear-gradient(135deg, #0F172A, #1E40AF);
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 10px #38BDF8;
+
+    animation: entrada 1s;
+    animation-delay: 0.8s;
+    animation-fill-mode: backwards;
+}
+
+.projetos h2 {
+    text-align: center;
+}
+
+.projetos p {
+    margin-top: 10px;
+}
+
+.projetos:active {
+    border: 2px solid cornflowerblue;
+}
+
+
+/* =========================
+   CONTATO
+   ========================= */
+
+.contato {
+    background: linear-gradient(135deg, #0F172A, #1e40af);
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 10px #38BDF8;
+    text-align: center;
+    animation: entrada 1s;
+    animation-delay: 1.2s;
+    animation-fill-mode: backwards;
+    
+}
+
+.contato h2 {
+    text-align: center;
+}
+
+.contato:active {
+    border: 2px solid cornflowerblue;
+}
+
+.contato a {
+  color: skyblue;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+#email.copiado {
+  color: #4ADE80;
+}
+/* =========================
+   BOTÃO VOLTAR
+   ========================= */
+
+#voltar {
+    background: linear-gradient(135deg, #38BDF8, #2563EB);
+    color: #FFFFFF;
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: transform 0.1s;
+}
+
+#voltar:active {
+    transform: scale(0.95);
+}
+
+
+/* =========================
+   RODAPÉ
+   ========================= */
+
+.rodape {
+    padding: 30px;
+    text-align: center;
+}
